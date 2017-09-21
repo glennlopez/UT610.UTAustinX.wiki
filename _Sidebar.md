@@ -1,7 +1,7 @@
-![](http://blog.marcio-pulcinelli.com/wp-content/uploads/2014/02/launchpad-tivac-01.jpg)
+[//]: # (http://blog.marcio-pulcinelli.com/wp-content/uploads/2014/02/launchpad-tivac-01.jpg)
 **TM4C123G** [(datasheet)](http://www.ti.com/lit/ds/spms376e/spms376e.pdf)
 
-> TM4C123G is a 32bit MCU based on the ARM® Cortex®-M4F architecture. Make sure to read [C++ Support on TI Compilers](http://processors.wiki.ti.com/index.php/C%2B%2B_Support_in_TI_Compilers) if you plan on using C++ 
+> TM4C123G is a 32bit MCU based on the ARM® Cortex®-M4F architecture. Make sure to read [C++ Support on TI Compilers](http://processors.wiki.ti.com/index.php/C%2B%2B_Support_in_TI_Compilers) if you plan on using C++
 
 * [Port Configuration](https://training.ti.com/tm4c123g-launchpad-workshop-series-3-15-tivaware-initialization-and-gpio?cu=12299)
    * [GPIO](https://github.com/glennlopez/EmbeddedSystems.Playground/wiki/GPIO-Port-Configuration)
